@@ -36,3 +36,7 @@ Este projeto é um exemplo de uma implementação minima para utilização do St
 * `SwaggerConfig` - Classe responsável por configurar o framework Swagger para utilizar autenticação JWT.
 
 * `SecurityConfig` - Classe responsável por configurar o framework Spring Security.
+
+### Referencias
+------
+<https://medium.com/@ajitdhulam/jwt-json-web-token-in-django-rest-api-3056df2a4dfa>
