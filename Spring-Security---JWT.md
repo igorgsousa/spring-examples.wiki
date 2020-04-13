@@ -21,12 +21,12 @@ Este projeto é um exemplo de uma implementação minima para utilização do St
 ------
 `jwt.secret` - Propriedade que define o segredo usado pelo algoritmo de hash para criptografia do token
 
-### Classes necessarias
+### Classes necessárias
 ------
 
 * `JwtTokenUtil` - Classe responsável por gerenciar (criar, armazenar e validar) os tokens.
 
-* `UserService` - Classe responsável por procurar o objeto `User`com o email passado como argumento. Deve implementar a interface `UserDetailsService` e o retorno do metodo `loadUserByUsername` deve retornar um objeto da classe `org.springframework.security.core.userdetails.User` do framework Spring Security.
+* `UserService` - Classe responsável por procurar o objeto `User`com o email passado como argumento. Deve implementar a interface `UserDetailsService` e o retorno do método `loadUserByUsername` deve retornar um objeto da classe `org.springframework.security.core.userdetails.User` do framework Spring Security.
 
 * `JwtRequestFilter` - Classe responsável por filtrar cada requisição e realizar a autenticação. A autenticação é realizada procurando nos headers da requisição a chave **Authorization**. Caso encontre o token, realiza validação do token e se tudo estiver valido insere a autenticação do usuário no contexto de segurança.
 
