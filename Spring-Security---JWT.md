@@ -16,5 +16,10 @@ Este projeto eh um exemplo de uma implementação minima para utilização do St
 
 * `UserService` - Classe responsável por procurar o objeto `User`com o email passado como argumento. Deve implementar a interface `UserDetailsService` e o retorno do metodo `loadUserByUsername` deve retornar um objeto da classe `org.springframework.security.core.userdetails.User` do framework Spring Security.
 
+* `JwtRequestFilter` - Classe responsável por filtrar cada requisição e realizar a autenticação. A autenticação eh realizada procurando nos headers da requisição a chave **Authorization**. Caso encontre o token, realiza validação do token e se tudo estiver valido insere a autenticação do usuário no contexto de segurança.
 
+* `JwtAuthenticationEntryPoint` - Classe responsável montar a resposta da requisição quando a autenticação falha (token invalido, sem presença de token).
+
+
+* `SwaggerConfig` - Classe responsável por configurar o framework Swagger para utilizar autenticação JWT.
 
