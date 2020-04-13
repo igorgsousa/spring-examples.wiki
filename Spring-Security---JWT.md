@@ -40,3 +40,4 @@ Este projeto é um exemplo de uma implementação minima para utilização do St
 ### Referencias
 ------
 <https://medium.com/@ajitdhulam/jwt-json-web-token-in-django-rest-api-3056df2a4dfa>
+<https://medium.com/rapaduratech/criando-um-token-jwt-para-autenticação-em-spring-boot-371ccb54a093>
