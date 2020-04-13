@@ -39,5 +39,6 @@ Este projeto é um exemplo de uma implementação minima para utilização do St
 
 ### Referencias
 ------
-<https://medium.com/@ajitdhulam/jwt-json-web-token-in-django-rest-api-3056df2a4dfa>
-<https://medium.com/rapaduratech/criando-um-token-jwt-para-autenticação-em-spring-boot-371ccb54a093>
+[Conceitos JWT](https://medium.com/@ajitdhulam/jwt-json-web-token-in-django-rest-api-3056df2a4dfa)
+[Implementando JWT + Spring Security](https://medium.com/rapaduratech/criando-um-token-jwt-para-autenticação-em-spring-boot-371ccb54a093)
+[Configurando JWT + Swagger](https://medium.com/@hughjd/auto-inject-oauth-tokens-with-swagger2-and-spring-boot-7d9e71d2248a)
