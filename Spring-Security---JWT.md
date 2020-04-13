@@ -1,4 +1,7 @@
 Este projeto é um exemplo de uma implementação minima para utilização do Spring Security utilizando o método JWT(Json Web Token). 
+Para implementação foi utilizado as seguintes especificações:
+* Java 8
+* Spring boot 2.2.6
 
 ## Json Web Token
 
