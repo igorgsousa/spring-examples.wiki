@@ -2,10 +2,17 @@ Este projeto é um exemplo de uma implementação minima para utilização do St
 
 ## Json Web Token
 
-### Workflow
+### Funcionamento do JWT
 !["Processo JWT"](https://miro.medium.com/max/1400/1*WrMX8PcUWaRwF00deECtzQ.png)
 
-### Dependencias 
+1. **Cliente** manda uma requisição enviando as credenciais para autenticação (Usuário e senha) 
+2. **Aplicação** verifica as credenciais e se for validas, gera um novo token e o envia para o cliente na resposta da requisição
+3. **Cliente** armazena o token (local storage , cookies) 
+4. **Cliente** envia o token a cada requisição para a aplicação
+5. **Aplicação** valida o token e se for valido continua para processar o recurso solicitado. Se for invalido retorna a resposta com o código http _401_
+
+
+### Dependências 
 ------
 * [spring-boot-starter-security](https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-starter-security) - Starter do Spring Boot para seguranca 
 * [io.jsonwebtoken](https://mvnrepository.com/artifact/io.jsonwebtoken/jjwt) - Biblioteca usada para gerar o JWT
