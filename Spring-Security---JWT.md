@@ -23,3 +23,4 @@ Este projeto eh um exemplo de uma implementação minima para utilização do St
 
 * `SwaggerConfig` - Classe responsável por configurar o framework Swagger para utilizar autenticação JWT.
 
+* `SecurityConfig` - Classe responsável por configurar o framework Spring Security.
