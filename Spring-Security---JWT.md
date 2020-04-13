@@ -8,3 +8,10 @@ Este projeto eh um exemplo de uma implementação minima para utilização do St
 ### Application.properties
 ------
 `jwt.secret` - Propriedade que define o segredo usado pelo algoritmo de hash para criptografia do token
+
+### Classes necessarias
+------
+
+* `JwtTokenUtil` - Classe responsável por gerenciar (criar, armazenar e validar) os tokens.
+
+
