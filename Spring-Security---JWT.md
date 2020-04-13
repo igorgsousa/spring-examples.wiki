@@ -4,3 +4,7 @@ Este projeto eh um exemplo de uma implementação minima para utilização do St
 ------
 * [spring-boot-starter-security](https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-starter-security) - Starter do Spring Boot para seguranca 
 * [io.jsonwebtoken](https://mvnrepository.com/artifact/io.jsonwebtoken/jjwt) - Biblioteca usada para gerar o JWT
+
+### Application.properties
+------
+`jwt.secret` - Propriedade que define o segredo usado pelo algoritmo de hash para criptografia do token
