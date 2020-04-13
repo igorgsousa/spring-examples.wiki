@@ -14,4 +14,7 @@ Este projeto eh um exemplo de uma implementação minima para utilização do St
 
 * `JwtTokenUtil` - Classe responsável por gerenciar (criar, armazenar e validar) os tokens.
 
+* `UserService` - Classe responsável por procurar o objeto `User`com o email passado como argumento. Deve implementar a interface `UserDetailsService` e o retorno do metodo `loadUserByUsername` deve retornar um objeto da classe `org.springframework.security.core.userdetails.User` do framework Spring Security.
+
+
 
