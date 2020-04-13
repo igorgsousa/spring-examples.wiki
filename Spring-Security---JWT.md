@@ -1,8 +1,9 @@
 Este projeto é um exemplo de uma implementação minima para utilização do String Security utilizando o método JWT(Json Web Token). 
 
-### Json Web Token
+## Json Web Token
 
-![alt text](https://miro.medium.com/max/1400/1*WrMX8PcUWaRwF00deECtzQ.png "Processo JWT")
+### Workflow
+!["Processo JWT"](https://miro.medium.com/max/1400/1*WrMX8PcUWaRwF00deECtzQ.png)
 
 ### Dependencias 
 ------
