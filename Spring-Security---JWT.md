@@ -1,4 +1,4 @@
-Este projeto é um exemplo de uma implementação minima para utilização do String Security utilizando o método JWT(Json Web Token). 
+Este projeto é um exemplo de uma implementação minima para utilização do Spring Security utilizando o método JWT(Json Web Token). 
 
 ## Json Web Token
 
