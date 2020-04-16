@@ -10,9 +10,16 @@ Swagger2 é um framework para geração e manutenção de documentação automat
 
 ### Como funciona?
 
-Toda vez que e executado um novo _build_ no projeto o serviço do swagger e invocado. Ele procura os Endpoint's da da aplicação e então gera uma nova documentacao atualizada.
+Em todo novo processo de _build_ da aplicação o serviço do swagger é invocado. Ele procura os Endpoint's da da aplicação e então gera uma nova documentação atualizada.
 
 ### Como Acesso?
 
-A documentacao gerada pode ser acessada quando a aplicacao estiver executando na url
+A documentação gerada pode ser acessada quando a aplicação estiver executando na seguinte url:
 <http://url_da_aplicacao:porta_da_aplicacao/swagger-ui.html/>
+
+### Como fica a seguranca?
+
+Caso o projeto implemente alguma estrategia de seguranca, o framework fornece métodos para configuração da autenticação. 
+Esses métodos variam conforme a estrategia de seguranca. Para a estrategia JWT de uma olhada em :
+
+* [spring-security-jwt](https://github.com/igorgsousa/spring-examples/wiki/Spring-Security---JWT) - Implementacao minima do Spring Security utilizando o metodo JWT.
