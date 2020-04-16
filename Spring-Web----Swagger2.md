@@ -24,3 +24,12 @@ Caso o projeto implemente alguma estrategia de seguranca, o framework fornece m�
 Esses métodos variam conforme a estrategia de seguranca. Para a estrategia JWT de uma olhada em :
 
 * [spring-security-jwt](https://github.com/igorgsousa/spring-examples/wiki/Spring-Security---JWT) - Implementacao minima do Spring Security utilizando o metodo JWT.
+
+### Dependências 
+------
+* [spring-boot-starter-web](https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-starter-web) - Starter do Spring Boot para aplicações web 
+* [springfox-swagger2](https://mvnrepository.com/artifact/io.springfox/springfox-swagger2) - Biblioteca usada para gerar a documentacao Swagger
+* [springfox-swagger-ui](https://mvnrepository.com/artifact/io.springfox/springfox-swagger-ui/) - Biblioteca usada para gerar a interface de usuário do Swagger
+
+
+
