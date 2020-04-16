@@ -16,6 +16,7 @@ Em todo novo processo de _build_ da aplicação o serviço do swagger é invocad
 
 A documentação gerada pode ser acessada quando a aplicação estiver executando na seguinte url:
 <http://url_da_aplicacao:porta_da_aplicacao/swagger-ui.html/>
+ex:_http://localhost:8080/swagger-ui.html_
 
 ### Como fica a seguranca?
 
