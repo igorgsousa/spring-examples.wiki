@@ -32,4 +32,9 @@ Esses métodos variam conforme a estrategia de seguranca. Para a estrategia JWT 
 * [springfox-swagger-ui](https://mvnrepository.com/artifact/io.springfox/springfox-swagger-ui/) - Biblioteca usada para gerar a interface de usuário do Swagger
 
 
+### Classes necessárias
+------
+
+* `SwaggerConfig` - Classe responsável por configurar a utilização do Swagger na aplicação.
+
 
